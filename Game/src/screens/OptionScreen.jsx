@@ -5,6 +5,8 @@ import characterData from '../data/characters.json'
 
 export default function OptionScreen() {
   const store = useGameStore()
+  const bgmVolume = useGameStore(s => s.bgmVolume)
+  const seVolume = useGameStore(s => s.seVolume)
   const [tab, setTab] = useState('volume')
   const metCharacters = useGameStore(s => s.metCharacters)
 
@@ -44,13 +46,13 @@ export default function OptionScreen() {
         <div className="option-screen__content">
           <div className="option-screen__slider-group">
             <label>BGM</label>
-            <input type="range" min="0" max="100" value={store.bgmVolume} onChange={handleBgmChange} className="option-screen__slider" />
-            <span>{store.bgmVolume}%</span>
+            <input type="range" min="0" max="100" value={bgmVolume} onChange={handleBgmChange} className="option-screen__slider" />
+            <span>{bgmVolume}%</span>
           </div>
           <div className="option-screen__slider-group">
             <label>SE</label>
-            <input type="range" min="0" max="100" value={store.seVolume} onChange={handleSeChange} className="option-screen__slider" />
-            <span>{store.seVolume}%</span>
+            <input type="range" min="0" max="100" value={seVolume} onChange={handleSeChange} className="option-screen__slider" />
+            <span>{seVolume}%</span>
           </div>
           <button className="btn btn--secondary" onClick={handleReset}>初期化</button>
         </div>

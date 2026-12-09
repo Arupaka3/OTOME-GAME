@@ -128,16 +128,16 @@ export default function GameScreen() {
   const isChoice = currentDialogue?.type === 'choice'
 
   return (
-    <div className="game-screen">
+    <div className="game-screen" onClick={!isChoice ? handleAdvance : undefined}>
       <div className="game-screen__bg" style={{ backgroundColor: bgConfig.color }}>
         <div className="game-screen__bg-label">{bgConfig.label}</div>
       </div>
 
-      <div className="game-screen__month-indicator">{monthLabel}</div>
+      <div className="game-screen__month-indicator" onClick={e => e.stopPropagation()}>{monthLabel}</div>
 
       <button
         className="game-screen__option-btn"
-        onClick={() => store.navigateTo('options')}
+        onClick={(e) => { e.stopPropagation(); store.navigateTo('options'); }}
         title="オプション"
       >
         ⚙

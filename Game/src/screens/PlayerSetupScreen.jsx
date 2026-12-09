@@ -14,7 +14,7 @@ export default function PlayerSetupScreen() {
 
   function handleStart() {
     store.setPlayerInfo({
-      playerLastName: lastName || '佐藤',
+      playerLastName: lastName || '鈴木',
       playerFirstName: firstName || '春香',
       playerBloodType: bloodType,
       playerBirthday: `${birthMonth}月${birthDay}日`,

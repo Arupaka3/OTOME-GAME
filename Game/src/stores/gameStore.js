@@ -1,7 +1,7 @@
 import { create } from 'zustand'
 
 const initialPlayerState = {
-  playerLastName: '佐藤',
+  playerLastName: '鈴木',
   playerFirstName: '春香',
   playerBloodType: 'A',
   playerBirthday: '8月12日',

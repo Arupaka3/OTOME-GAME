@@ -110,3 +110,17 @@ Game/
 | BGM/SE | 無音 | ファイル配置で有効化 |
 | 背景画像 | CSS色のプレースホルダー | 画像配置で差し替え |
 | ギャラリーCG | 未登録 | |
+
+## 変更履歴
+
+### 2026-12-09 — 修正: ギャラリー・戻るボタン・名前変更・背景クリック・画像更新 (`d7a9b1b`)
+
+| # | 修正内容 | 変更ファイル |
+|---|----------|-------------|
+| 1 | ギャラリースロットに `aspect-ratio: 16/9` を追加し、サイズを統一 | `styles.css` |
+| 2 | 戻るボタン（btn--secondary）を濃紺背景＋白文字に変更し、視認性を向上 | `styles.css` |
+| 3 | オプション画面の初期化ボタンで音量スライダーが正しくリセットされるよう Zustand セレクタを修正 | `OptionScreen.jsx` |
+| 4 | 主人公のデフォルト名を「佐藤」→「鈴木」に変更（ストーリー台詞も連動修正） | `gameStore.js`, `characters.json`, `PlayerSetupScreen.jsx`, `april.json`, `may.json`, `july.json`, `august.json`, `october.json`, `december.json` |
+| 5 | ゲーム画面の背景クリックでダイアログ送りが可能に（メニュー・選択肢ボタンには影響なし） | `GameScreen.jsx` |
+| 6 | 佐藤花奈のプロフィールを2年→1年に変更（台詞の「先輩」→「ちゃん」も修正） | `characters.json`, `april.json`, `july.json`, `june.json` |
+| 7 | キャラクター画像を `figs/1/` の新 PNG に差し替え、旧 JPG を削除。`figs/` を `Original/` と `1/` のサブディレクトリに整理 | `characters.json`, `characters/kujo.png`, `miyoshi.png`, `matsuki.png` |

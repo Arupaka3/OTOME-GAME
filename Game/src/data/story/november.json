@@ -1,0 +1,167 @@
+{
+  "month": 11,
+  "monthName": "11月",
+  "title": "文化祭",
+  "scenes": [
+    {
+      "id": "nov_01",
+      "background": "festival",
+      "bgm": null,
+      "characters": [],
+      "dialogues": [
+        {
+          "type": "narration",
+          "text": "十一月、千葉理工大の文化祭『理工祭』が始まった。"
+        },
+        {
+          "type": "narration",
+          "text": "キャンパスは模擬店やステージで賑わっている。管弦楽団の演奏も予定されていて、私もドキドキだ。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "haruka",
+          "text": "わぁ、すごい人！　文化祭ってこんなに盛り上がるんだ！"
+        }
+      ]
+    },
+    {
+      "id": "nov_kujo_01",
+      "background": "concert_hall",
+      "bgm": null,
+      "route": "kujo",
+      "characters": [
+        { "id": "kujo", "position": "center" }
+      ],
+      "dialogues": [
+        {
+          "type": "narration",
+          "text": "文化祭のライブステージ。九条くんがバンドでドラムを叩いていた。"
+        },
+        {
+          "type": "narration",
+          "text": "普段の静かな彼からは想像できないほど、激しく、情熱的な演奏——"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "haruka",
+          "text": "九条くん……すごい。あんな顔もするんだ……"
+        },
+        {
+          "type": "narration",
+          "text": "ステージを降りた九条くんに駆け寄った。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "haruka",
+          "text": "かっこよかった！　ドラム、すごく上手なんだね！"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "kujo",
+          "text": "……来てくれたんですか。ありがとうございます。"
+        },
+        {
+          "type": "narration",
+          "text": "薄く汗をかいた九条くんの表情は、いつもより少しだけ柔らかかった。"
+        }
+      ]
+    },
+    {
+      "id": "nov_miyoshi_01",
+      "background": "festival",
+      "bgm": null,
+      "route": "miyoshi",
+      "characters": [
+        { "id": "miyoshi", "position": "center" }
+      ],
+      "dialogues": [
+        {
+          "type": "dialogue",
+          "speaker": "miyoshi",
+          "text": "春香ちゃーん！　俺のたこ焼き食べてって！　本場仕込みやで！"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "haruka",
+          "text": "三好先輩、たこ焼きの屋台やってるんですか！？"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "miyoshi",
+          "text": "せやで！　関西人の意地にかけて、最高のたこ焼きを焼くで！"
+        },
+        {
+          "type": "narration",
+          "text": "先輩のたこ焼きは大人気で、行列ができていた。一緒に手伝うことになった。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "miyoshi",
+          "text": "春香ちゃんのおかげで助かったわ。……ありがとな。"
+        },
+        {
+          "type": "narration",
+          "text": "少し照れたように笑う先輩。そんな顔、初めて見た。"
+        }
+      ]
+    },
+    {
+      "id": "nov_matsuki_01",
+      "background": "concert_hall",
+      "bgm": null,
+      "route": "matsuki",
+      "characters": [
+        { "id": "matsuki", "position": "center" }
+      ],
+      "dialogues": [
+        {
+          "type": "narration",
+          "text": "文化祭のメインステージ。管弦楽団の演奏が始まった。"
+        },
+        {
+          "type": "narration",
+          "text": "指揮台に立つ松木先輩。その姿は堂々として、いつもの優しい雰囲気とはまた違う輝きがあった。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "haruka",
+          "text": "松木先輩、本当にかっこいい……"
+        },
+        {
+          "type": "narration",
+          "text": "演奏後、先輩のもとへ。もうすぐ先輩の誕生日だ——何かサプライズを考えなくちゃ。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "matsuki",
+          "text": "春香ちゃん、聴いてくれてありがとう。君がいると思うと、自然と力が入るよ。"
+        },
+        {
+          "type": "narration",
+          "text": "まっすぐな言葉に、顔が熱くなった。"
+        }
+      ]
+    },
+    {
+      "id": "nov_02",
+      "background": "campus_entrance",
+      "bgm": null,
+      "characters": [],
+      "dialogues": [
+        {
+          "type": "narration",
+          "text": "文化祭が終わり、片付けを終えたキャンパスに夕日が差し込む。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "haruka",
+          "text": "楽しかったなぁ……もう十一月も終わりかぁ。"
+        },
+        {
+          "type": "narration",
+          "text": "秋が深まり、冬の気配が近づいてくる。クリスマスまで、あと少し——"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "gameTitle": "千葉理工ラプソディ",
+  "gameSubtitle": "〜青春のハーモニー〜",
+  "version": "0.1.0",
+  "theme": {
+    "primary": "#2563eb",
+    "primaryDark": "#1e3a8a",
+    "primaryLight": "#60a5fa",
+    "accent": "#38bdf8",
+    "bgDark": "#0f172a",
+    "bgMedium": "#1e293b",
+    "bgLight": "#e0f2fe",
+    "textLight": "#f8fafc",
+    "textDark": "#0f172a",
+    "saveSlotEmpty": "#3b82f6",
+    "saveSlotBg": "#bae6fd"
+  },
+  "months": [
+    { "month": 4, "file": "april", "title": "出会い" },
+    { "month": 5, "file": "may", "title": "サークルとの出会い" },
+    { "month": 6, "file": "june", "title": "スポーツフェスティバル" },
+    { "month": 7, "file": "july", "title": "期末テスト" },
+    { "month": 8, "file": "august", "title": "夏休み・花火大会" },
+    { "month": 9, "file": "september", "title": "ハッカソン" },
+    { "month": 10, "file": "october", "title": "中間テスト" },
+    { "month": 11, "file": "november", "title": "文化祭" },
+    { "month": 12, "file": "december", "title": "クリスマス" },
+    { "month": 13, "file": "epilogue", "title": "エピローグ" }
+  ],
+  "backgrounds": {
+    "campus_entrance": { "label": "キャンパス入口", "color": "#4ade80" },
+    "classroom": { "label": "教室", "color": "#fbbf24" },
+    "cafeteria": { "label": "学食", "color": "#fb923c" },
+    "gym": { "label": "体育館", "color": "#f87171" },
+    "library": { "label": "図書館", "color": "#a78bfa" },
+    "izakaya": { "label": "居酒屋", "color": "#f59e0b" },
+    "park": { "label": "公園", "color": "#34d399" },
+    "festival": { "label": "祭り会場", "color": "#fb7185" },
+    "concert_hall": { "label": "コンサートホール", "color": "#818cf8" },
+    "christmas": { "label": "クリスマスイルミネーション", "color": "#e879f9" }
+  },
+  "gallerySlots": 12,
+  "saveSlots": 30,
+  "saveSlotsPerPage": 6,
+  "savePages": 5
+}

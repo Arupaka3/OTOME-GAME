@@ -1,0 +1,121 @@
+{
+  "month": 13,
+  "monthName": "エピローグ",
+  "title": "これからの日々",
+  "scenes": [
+    {
+      "id": "epi_kujo_01",
+      "background": "campus_entrance",
+      "bgm": null,
+      "route": "kujo",
+      "characters": [
+        { "id": "kujo", "position": "center" }
+      ],
+      "dialogues": [
+        {
+          "type": "narration",
+          "text": "年が明けた一月。冬のキャンパスを、九条くんと二人で歩いている。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "kujo",
+          "text": "春香さん、手が冷たいですね。"
+        },
+        {
+          "type": "narration",
+          "text": "そう言って、九条くんは私の手を握ってくれた。あの無表情だった人が、今はこんなにも自然に笑っている。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "haruka",
+          "text": "九条くん、最近よく笑うようになったね。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "kujo",
+          "text": "……あなたのおかげです。これからもよろしくお願いします、春香さん。"
+        },
+        {
+          "type": "narration",
+          "text": "これは、私たちの物語の始まり——"
+        }
+      ]
+    },
+    {
+      "id": "epi_miyoshi_01",
+      "background": "izakaya",
+      "bgm": null,
+      "route": "miyoshi",
+      "characters": [
+        { "id": "miyoshi", "position": "center" }
+      ],
+      "dialogues": [
+        {
+          "type": "narration",
+          "text": "年が明けて、今日も居酒屋のバイト。でも、隣には三好先輩——いや、陽斗がいる。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "miyoshi",
+          "text": "春香ちゃん、お客さん来たで。……ふふ、一緒に働けるん、やっぱ最高やな。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "haruka",
+          "text": "もう、仕事中ですよ先輩！"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "miyoshi",
+          "text": "ははっ、ごめんごめん。でもほんまに幸せやねん。これからもよろしくな、春香。"
+        },
+        {
+          "type": "narration",
+          "text": "太陽みたいな笑顔は変わらない。でも、その笑顔が私だけに向けられていると知っている。"
+        },
+        {
+          "type": "narration",
+          "text": "これは、私たちの物語の始まり——"
+        }
+      ]
+    },
+    {
+      "id": "epi_matsuki_01",
+      "background": "concert_hall",
+      "bgm": null,
+      "route": "matsuki",
+      "characters": [
+        { "id": "matsuki", "position": "center" }
+      ],
+      "dialogues": [
+        {
+          "type": "narration",
+          "text": "年が明けた一月。練習室で、松木先輩と一緒に音楽を奏でている。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "matsuki",
+          "text": "春香、今の演奏すごくよかったよ。入団したときから考えると、本当に上手くなったね。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "haruka",
+          "text": "先輩がいつも優しく教えてくれたおかげです。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "matsuki",
+          "text": "これからも一緒に音楽やろうね。……いや、音楽だけじゃなくて、全部。ずっと一緒に。"
+        },
+        {
+          "type": "narration",
+          "text": "先輩の笑顔を見ると、小さい頃から変わらない温かさを感じる。でも、それは今やもっと特別なものになっている。"
+        },
+        {
+          "type": "narration",
+          "text": "これは、私たちの物語の始まり——"
+        }
+      ]
+    }
+  ]
+}

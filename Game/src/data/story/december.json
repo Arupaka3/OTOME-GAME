@@ -1,0 +1,217 @@
+{
+  "month": 12,
+  "monthName": "12月",
+  "title": "クリスマス",
+  "scenes": [
+    {
+      "id": "dec_01",
+      "background": "classroom",
+      "bgm": null,
+      "characters": [],
+      "dialogues": [
+        {
+          "type": "narration",
+          "text": "十二月。冷たい風がキャンパスを吹き抜ける。期末試験が目の前に迫っていた。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "haruka",
+          "text": "寒い……けど、テスト頑張らないと。"
+        },
+        {
+          "type": "narration",
+          "text": "この半年で、私はずいぶん成長できた気がする。それは、周りの人たちのおかげだ。"
+        }
+      ]
+    },
+    {
+      "id": "dec_02",
+      "background": "campus_entrance",
+      "bgm": null,
+      "characters": [],
+      "dialogues": [
+        {
+          "type": "narration",
+          "text": "期末試験が終わった。キャンパスにはイルミネーションが飾られ、クリスマスムードが漂っている。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "haruka",
+          "text": "終わったぁ……！　イルミネーション、きれいだなぁ。"
+        },
+        {
+          "type": "narration",
+          "text": "クリスマスイブ。私の携帯にメッセージが届いた——"
+        }
+      ]
+    },
+    {
+      "id": "dec_kujo_01",
+      "background": "christmas",
+      "bgm": null,
+      "route": "kujo",
+      "characters": [
+        { "id": "kujo", "position": "center" }
+      ],
+      "dialogues": [
+        {
+          "type": "narration",
+          "text": "クリスマスイブの夕方。九条くんに呼び出されて、キャンパスのイルミネーションの前に来た。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "kujo",
+          "text": "佐藤さん……いえ、春香さん。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "haruka",
+          "text": "えっ……名前で……？"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "kujo",
+          "text": "ずっと……伝えたいことがあったんです。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "kujo",
+          "text": "僕は感情を表に出すのが得意ではありません。でも……あなたの隣にいると、自然と笑えるようになりました。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "kujo",
+          "text": "春香さん。僕と……付き合ってください。"
+        },
+        {
+          "type": "narration",
+          "text": "イルミネーションの光に照らされた九条くんの瞳には、今まで見たことのない熱がこもっていた。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "haruka",
+          "text": "……うん。私も、九条くんのこと……好きです。"
+        },
+        {
+          "type": "narration",
+          "text": "冬の冷たい空気の中、九条くんの手がそっと私の手を包んだ。温かかった。"
+        }
+      ]
+    },
+    {
+      "id": "dec_miyoshi_01",
+      "background": "christmas",
+      "bgm": null,
+      "route": "miyoshi",
+      "characters": [
+        { "id": "miyoshi", "position": "center" }
+      ],
+      "dialogues": [
+        {
+          "type": "narration",
+          "text": "クリスマスイブ。三好先輩と二人で、近くの公園を歩いていた。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "miyoshi",
+          "text": "なぁ、春香ちゃん。ちょっとだけ……聞いてほしいことがあんねん。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "haruka",
+          "text": "先輩？　なんですか？"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "miyoshi",
+          "text": "俺さ、いつも明るくしてるけど……本当は、ずっと一人で頑張ってきてん。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "miyoshi",
+          "text": "でも春香ちゃんと出会ってから、一人じゃないって思えるようになった。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "miyoshi",
+          "text": "俺、お前のことがめっちゃ好きやねん。付き合ってくれへん？"
+        },
+        {
+          "type": "narration",
+          "text": "いつもの軽い調子じゃない。真剣な瞳で、まっすぐ私を見つめている。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "haruka",
+          "text": "……先輩。私も、三好先輩のことが好きです。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "miyoshi",
+          "text": "……っ、ほんまに！？　やった……めっちゃ嬉しいわ。"
+        },
+        {
+          "type": "narration",
+          "text": "三好先輩の目が潤んでいた。泣き笑いの顔が、イルミネーションに照らされてきらきら輝いている。"
+        }
+      ]
+    },
+    {
+      "id": "dec_matsuki_01",
+      "background": "christmas",
+      "bgm": null,
+      "route": "matsuki",
+      "characters": [
+        { "id": "matsuki", "position": "center" }
+      ],
+      "dialogues": [
+        {
+          "type": "narration",
+          "text": "クリスマスイブ。松木先輩に誘われて、大学の練習室にやってきた。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "matsuki",
+          "text": "春香ちゃん、来てくれてありがとう。今日は、どうしても伝えたいことがあるんだ。"
+        },
+        {
+          "type": "narration",
+          "text": "先輩はフルートを手に取ると、静かに一曲を奏でた。その音色は、とても優しくて——"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "matsuki",
+          "text": "この曲、春香ちゃんのために作ったんだ。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "haruka",
+          "text": "えっ……私のために……？"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "matsuki",
+          "text": "小さい頃からずっと、俺にとって春香ちゃんは特別だった。春香、俺と付き合ってくれないか？"
+        },
+        {
+          "type": "narration",
+          "text": "幼馴染のお兄ちゃんではなく、一人の男性として——松木先輩が、私を見つめている。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "haruka",
+          "text": "……松木先輩。私も、先輩のことが好きです。ずっと。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "matsuki",
+          "text": "……ありがとう、春香。本当に、嬉しい。"
+        },
+        {
+          "type": "narration",
+          "text": "先輩が私をそっと抱きしめた。フルートの残響のように、温かな幸福感が胸に広がっていく——"
+        }
+      ]
+    }
+  ]
+}

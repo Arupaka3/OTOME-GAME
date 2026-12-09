@@ -1,0 +1,79 @@
+{
+  "protagonist": {
+    "id": "haruka",
+    "defaultLastName": "佐藤",
+    "defaultFirstName": "春香",
+    "defaultBloodType": "A",
+    "defaultBirthday": "8月12日",
+    "department": "情報工学部 情報工学科",
+    "year": 1,
+    "personality": "健気、芯がある、ちょっとドジ、鈍感",
+    "image": "/assets/images/characters/haruka.jpg",
+    "description": "千葉理工大学に入学したばかりの1年生。音楽サークルに所属し、居酒屋でバイトをしている。実家暮らし。"
+  },
+  "targets": [
+    {
+      "id": "kujo",
+      "lastName": "九条",
+      "firstName": "蓮",
+      "fullName": "九条 蓮",
+      "bloodType": "A",
+      "birthday": "6月13日",
+      "year": 1,
+      "yearNote": "1浪",
+      "department": "情報工学部 情報工学科",
+      "type": "敬語、頭が良い、無表情",
+      "personality": "敬語で話す。頭脳明晰だが表情に乏しい。稀に見せる笑顔が魅力的。",
+      "details": "剣道サークル所属。趣味はドラム（個人でバンド活動）。プログラミングで収入を得ている。実家は千葉の由緒正しい家系の分家。仲の良い友達2人。嫉妬はするがさっぱり型。",
+      "image": "/assets/images/characters/kujo.jpg",
+      "color": "#6366f1"
+    },
+    {
+      "id": "miyoshi",
+      "lastName": "三好",
+      "firstName": "陽斗",
+      "fullName": "三好 陽斗",
+      "bloodType": "O",
+      "birthday": "9月8日",
+      "year": 2,
+      "department": "理工学部 機械工学科",
+      "type": "明るい、根は真面目、関西弁",
+      "personality": "関西弁で話す。明るく社交的だが、根は真面目。面倒見が良い。",
+      "details": "サークル無所属。居酒屋バイト（高校時代から）＋他2つ掛け持ち。一人暮らしで生活費は自分で賄う。友達は男女問わず多い。タバコ・パチンコはやらない。嫉妬はするがさっぱり型。",
+      "image": "/assets/images/characters/miyoshi.jpg",
+      "color": "#f59e0b"
+    },
+    {
+      "id": "matsuki",
+      "lastName": "松木",
+      "firstName": "奏太",
+      "fullName": "松木 奏太",
+      "bloodType": "B",
+      "birthday": "11月23日",
+      "year": 3,
+      "department": "情報工学部 認知情報科",
+      "type": "やさしい、視野が広い、表情豊か、リーダー気質",
+      "personality": "優しく包容力がある。視野が広くリーダー気質。表情豊かで周囲を安心させる。",
+      "details": "千葉理工大管弦楽団（フルート）。趣味は音楽。塾講師のバイト（実家が太いため社会勉強目的）。実家暮らし。友達はそこそこ多い。嫉妬はねちねち深め。幼馴染。",
+      "image": "/assets/images/characters/matsuki.jpg",
+      "color": "#10b981"
+    }
+  ],
+  "others": [
+    {
+      "id": "kana",
+      "lastName": "佐藤",
+      "firstName": "花奈",
+      "fullName": "佐藤 花奈",
+      "bloodType": "AB",
+      "birthday": "3月15日",
+      "year": 2,
+      "department": "情報工学部 情報工学科",
+      "type": "やさしい、主人公と仲良し",
+      "personality": "やさしく主人公とよく行動を共にする。交友関係は広くない。一人暮らし。",
+      "details": "サークル・趣味・バイトは未定。",
+      "image": null,
+      "color": "#ec4899"
+    }
+  ]
+}

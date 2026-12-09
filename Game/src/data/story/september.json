@@ -1,0 +1,189 @@
+{
+  "month": 9,
+  "monthName": "9月",
+  "title": "ハッカソン",
+  "scenes": [
+    {
+      "id": "sept_01",
+      "background": "campus_entrance",
+      "bgm": null,
+      "characters": [
+        { "id": "kana", "position": "left" }
+      ],
+      "dialogues": [
+        {
+          "type": "narration",
+          "text": "夏休みが明けた九月。掲示板に大きなポスターが貼り出されていた。"
+        },
+        {
+          "type": "narration",
+          "text": "『第3回 千葉理工大ハッカソン　チームで挑め！　テーマ：地域課題をITで解決』"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "kana",
+          "text": "ハッカソンだって！　春香ちゃん、出てみない？"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "haruka",
+          "text": "ハッカソン……チームで参加かぁ。誰と組もう？"
+        }
+      ]
+    },
+    {
+      "id": "sept_02",
+      "background": "campus_entrance",
+      "bgm": null,
+      "characters": [],
+      "dialogues": [
+        {
+          "type": "narration",
+          "text": "参加したいけど、誰と一緒に出ようか——"
+        },
+        {
+          "type": "choice",
+          "text": "誰と一緒にハッカソンに参加する？",
+          "choices": [
+            {
+              "text": "九条くんと参加する",
+              "setRoute": "kujo",
+              "nextScene": "sept_kujo_01"
+            },
+            {
+              "text": "三好先輩と参加する",
+              "setRoute": "miyoshi",
+              "nextScene": "sept_miyoshi_01"
+            },
+            {
+              "text": "松木先輩と参加する",
+              "setRoute": "matsuki",
+              "nextScene": "sept_matsuki_01"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sept_kujo_01",
+      "background": "classroom",
+      "bgm": null,
+      "route": "kujo",
+      "characters": [
+        { "id": "kujo", "position": "center" }
+      ],
+      "dialogues": [
+        {
+          "type": "dialogue",
+          "speaker": "haruka",
+          "text": "九条くん、一緒にハッカソン出ない？"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "kujo",
+          "text": "……僕とですか。構いませんが、足を引っ張らないでくださいね。"
+        },
+        {
+          "type": "narration",
+          "text": "厳しい言葉だけど、少しだけ嬉しそうに見えた……気のせいかな？"
+        },
+        {
+          "type": "narration",
+          "text": "ハッカソン当日。九条くんのプログラミングスキルは圧倒的だった。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "haruka",
+          "text": "九条くん、見て！　データベースの接続できたよ！"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "kujo",
+          "text": "……上出来です。"
+        },
+        {
+          "type": "narration",
+          "text": "九条くんがほんの一瞬、微笑んだ。初めて見る表情に、胸がどきっとした。"
+        }
+      ]
+    },
+    {
+      "id": "sept_miyoshi_01",
+      "background": "classroom",
+      "bgm": null,
+      "route": "miyoshi",
+      "characters": [
+        { "id": "miyoshi", "position": "center" }
+      ],
+      "dialogues": [
+        {
+          "type": "dialogue",
+          "speaker": "haruka",
+          "text": "三好先輩！　ハッカソン、一緒に出てくれませんか？"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "miyoshi",
+          "text": "ええやん！　俺、プログラミングはあんまやけど、アイデア出すんは得意やで！"
+        },
+        {
+          "type": "narration",
+          "text": "ハッカソン当日。三好先輩はお菓子やジュースを大量に持ち込んできた。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "miyoshi",
+          "text": "はい、差し入れ〜！　頭使うときは糖分補給が大事やからな！"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "haruka",
+          "text": "先輩のおかげでチームの雰囲気めちゃくちゃいいです……！"
+        },
+        {
+          "type": "narration",
+          "text": "学科は違うけれど、三好先輩の発想力とムードメーカーぶりで、チームは最高に盛り上がった。"
+        }
+      ]
+    },
+    {
+      "id": "sept_matsuki_01",
+      "background": "classroom",
+      "bgm": null,
+      "route": "matsuki",
+      "characters": [
+        { "id": "matsuki", "position": "center" }
+      ],
+      "dialogues": [
+        {
+          "type": "dialogue",
+          "speaker": "haruka",
+          "text": "松木先輩、ハッカソンに一緒に出てもらえませんか？"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "matsuki",
+          "text": "もちろん！　春香ちゃんと一緒ならきっと楽しいよ。"
+        },
+        {
+          "type": "narration",
+          "text": "ハッカソン当日。松木先輩のリーダーシップがチームを引っ張る。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "matsuki",
+          "text": "春香ちゃん、すごくいいアイデアだね。自信持って！　俺がサポートするから。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "haruka",
+          "text": "先輩……ありがとうございます。頑張ります！"
+        },
+        {
+          "type": "narration",
+          "text": "松木先輩が隣にいると、不思議と「大丈夫」って思える。頼もしくて、あたたかい人だ。"
+        }
+      ]
+    }
+  ]
+}

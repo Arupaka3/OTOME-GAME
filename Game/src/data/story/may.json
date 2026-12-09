@@ -1,0 +1,112 @@
+{
+  "month": 5,
+  "monthName": "5月",
+  "title": "サークルとの出会い",
+  "scenes": [
+    {
+      "id": "may_01",
+      "background": "campus_entrance",
+      "bgm": null,
+      "characters": [],
+      "dialogues": [
+        {
+          "type": "narration",
+          "text": "五月の風が気持ちいい。掲示板の前を通りかかると、一枚のポスターが目に留まった。"
+        },
+        {
+          "type": "narration",
+          "text": "『千葉理工大管弦楽団　新入団員募集中！　初心者歓迎♪』"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "haruka",
+          "text": "管弦楽団……音楽サークルかぁ。ちょっと気になるな。"
+        },
+        {
+          "type": "narration",
+          "text": "見学自由と書いてある。放課後、思い切って足を運んでみることにした。"
+        }
+      ]
+    },
+    {
+      "id": "may_02",
+      "background": "concert_hall",
+      "bgm": null,
+      "characters": [
+        { "id": "matsuki", "position": "center" }
+      ],
+      "dialogues": [
+        {
+          "type": "narration",
+          "text": "練習室に入ると、フルートの美しい旋律が響いていた。演奏しているのは、穏やかな笑顔の男性——"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "matsuki",
+          "text": "おっ、見学かな？　ようこそ！　俺は松木、三年生で団長をやってるよ。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "haruka",
+          "text": "あ、あの……佐藤春香です。フルート、すごく綺麗でした……！"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "matsuki",
+          "text": "ありがとう、春香ちゃん。楽器の経験は？　なくても全然大丈夫だよ。"
+        },
+        {
+          "type": "narration",
+          "text": "松木先輩の表情は豊かで、話しているだけで安心できる。……あれ、どこかで会ったことがあるような？"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "matsuki",
+          "text": "ん？　もしかして春香ちゃん……昔この辺に住んでなかった？"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "haruka",
+          "text": "えっ……あっ！　もしかして、まっくん……！？"
+        },
+        {
+          "type": "narration",
+          "text": "幼い頃の記憶が蘇る。近所に住んでいた、いつも優しかったお兄ちゃん——"
+        }
+      ]
+    },
+    {
+      "id": "may_03",
+      "background": "library",
+      "bgm": null,
+      "characters": [
+        { "id": "kujo", "position": "right" }
+      ],
+      "dialogues": [
+        {
+          "type": "narration",
+          "text": "中間テストが近づいてきた。図書館で勉強していると、隣の席に九条くんが座った。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "kujo",
+          "text": "佐藤さん、線形代数の範囲は確認しましたか。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "haruka",
+          "text": "う、うん……でも正直、行列のところが全然わからなくて……"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "kujo",
+          "text": "……であれば、こちらのノートを参考にしてください。ポイントをまとめてあります。"
+        },
+        {
+          "type": "narration",
+          "text": "相変わらず表情は変わらないけれど、九条くんはいつもさりげなく助けてくれる。"
+        }
+      ]
+    }
+  ]
+}

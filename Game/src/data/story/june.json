@@ -1,0 +1,100 @@
+{
+  "month": 6,
+  "monthName": "6月",
+  "title": "スポーツフェスティバル",
+  "scenes": [
+    {
+      "id": "june_01",
+      "background": "gym",
+      "bgm": null,
+      "characters": [],
+      "dialogues": [
+        {
+          "type": "narration",
+          "text": "六月、千葉理工大のスポーツフェスティバル。学科対抗で様々な競技が行われる。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "haruka",
+          "text": "うぅ……運動、あんまり得意じゃないんだけどなぁ……"
+        },
+        {
+          "type": "narration",
+          "text": "バレーボールの試合中、張り切ってボールを追いかけたら——思い切り転んでしまった。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "haruka",
+          "text": "いたたた……あはは、やっちゃった。"
+        }
+      ]
+    },
+    {
+      "id": "june_02",
+      "background": "gym",
+      "bgm": null,
+      "characters": [
+        { "id": "kujo", "position": "left" },
+        { "id": "miyoshi", "position": "right" }
+      ],
+      "dialogues": [
+        {
+          "type": "narration",
+          "text": "次の剣道エキシビションで、九条くんが出場した。その動きは鋭く、美しかった。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "haruka",
+          "text": "す、すごい……九条くん、あんなに強かったんだ。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "miyoshi",
+          "text": "おー、なかなかやるやん！　俺も負けてられへんなぁ！"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "haruka",
+          "text": "あっ、えっと……どちらさまですか？"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "miyoshi",
+          "text": "あ、ごめんごめん！　俺は三好、機械工学科の二年や。応援しに来ててん！"
+        },
+        {
+          "type": "narration",
+          "text": "太陽みたいな笑顔。初対面なのに、もうずっと前から知り合いだったみたいな距離感の人だ。"
+        }
+      ]
+    },
+    {
+      "id": "june_03",
+      "background": "cafeteria",
+      "bgm": null,
+      "characters": [
+        { "id": "kana", "position": "left" }
+      ],
+      "dialogues": [
+        {
+          "type": "narration",
+          "text": "スポーツフェスティバルが終わり、学食で花奈先輩と振り返る。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "kana",
+          "text": "春香ちゃん、転んだとき大丈夫だった？　見ててハラハラしちゃったよ。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "haruka",
+          "text": "あはは……膝をちょっと擦りむいただけだから大丈夫！　楽しかった！"
+        },
+        {
+          "type": "narration",
+          "text": "体は少し痛いけれど、充実した一日だった。大学って、いろんな人に出会える場所なんだな。"
+        }
+      ]
+    }
+  ]
+}

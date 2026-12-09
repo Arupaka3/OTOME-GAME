@@ -1,0 +1,109 @@
+{
+  "month": 8,
+  "monthName": "8月",
+  "title": "夏休み・花火大会",
+  "scenes": [
+    {
+      "id": "aug_01",
+      "background": "izakaya",
+      "bgm": null,
+      "characters": [
+        { "id": "miyoshi", "position": "center" }
+      ],
+      "dialogues": [
+        {
+          "type": "narration",
+          "text": "夏休みに入った。大学は休みだけど、居酒屋のバイトは忙しい。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "miyoshi",
+          "text": "夏は書き入れ時やからな〜。でもまぁ、春香ちゃんも大分慣れてきたやん？"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "haruka",
+          "text": "えへへ、三好先輩のおかげです。……先輩、バイト掛け持ちしてるんですよね？　大変じゃないですか？"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "miyoshi",
+          "text": "まぁ一人暮らしやし、生活費は自分で稼がなあかんからな。でも好きでやってるから全然苦やないで！"
+        },
+        {
+          "type": "narration",
+          "text": "笑顔でそう言う三好先輩。明るいだけじゃなく、ちゃんと自分の足で立っている人なんだ。"
+        }
+      ]
+    },
+    {
+      "id": "aug_02",
+      "background": "park",
+      "bgm": null,
+      "characters": [
+        { "id": "matsuki", "position": "left" },
+        { "id": "kujo", "position": "right" }
+      ],
+      "dialogues": [
+        {
+          "type": "narration",
+          "text": "八月中旬、地元の花火大会。浴衣を着て会場に向かうと——"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "matsuki",
+          "text": "あれ、春香ちゃん！　奇遇だね。浴衣、似合ってるよ。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "haruka",
+          "text": "松木先輩！　ありがとうございます。先輩もお祭り来てたんですね。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "kujo",
+          "text": "……佐藤さん。こんばんは。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "haruka",
+          "text": "九条くんも！　みんな来てるんだね。"
+        }
+      ]
+    },
+    {
+      "id": "aug_03",
+      "background": "park",
+      "bgm": null,
+      "characters": [
+        { "id": "kujo", "position": "left" },
+        { "id": "miyoshi", "position": "center" },
+        { "id": "matsuki", "position": "right" }
+      ],
+      "dialogues": [
+        {
+          "type": "dialogue",
+          "speaker": "miyoshi",
+          "text": "おーい！　みんなこっちおったんか！　焼きそば買ってきたで〜！"
+        },
+        {
+          "type": "narration",
+          "text": "三好先輩も合流して、みんなで花火を見上げた。"
+        },
+        {
+          "type": "narration",
+          "text": "夜空に咲く大輪の花火。隣にいるみんなの顔が、光に照らされて輝いている。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "haruka",
+          "text": "きれい……。みんなで見られてよかったな。"
+        },
+        {
+          "type": "narration",
+          "text": "この夏の思い出が、きっとずっと胸に残る——そんな予感がした。"
+        }
+      ]
+    }
+  ]
+}

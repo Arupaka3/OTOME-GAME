@@ -1,0 +1,160 @@
+{
+  "month": 10,
+  "monthName": "10月",
+  "title": "中間テスト",
+  "scenes": [
+    {
+      "id": "oct_01",
+      "background": "classroom",
+      "bgm": null,
+      "characters": [],
+      "dialogues": [
+        {
+          "type": "narration",
+          "text": "十月。後期の授業が始まり、あっという間に中間テストの時期がやってきた。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "haruka",
+          "text": "うぅ……後期は前期より科目も難しくなってる気がする……"
+        },
+        {
+          "type": "narration",
+          "text": "教科書とノートの山を前に、ため息をつく。誰かに助けてもらいたい……"
+        }
+      ]
+    },
+    {
+      "id": "oct_kujo_01",
+      "background": "library",
+      "bgm": null,
+      "route": "kujo",
+      "characters": [
+        { "id": "kujo", "position": "center" }
+      ],
+      "dialogues": [
+        {
+          "type": "dialogue",
+          "speaker": "kujo",
+          "text": "佐藤さん。もしよければ、一緒に勉強しませんか。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "haruka",
+          "text": "えっ、いいの！？　九条くんから誘ってくれるなんて珍しい……"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "kujo",
+          "text": "……別に。ハッカソンで一緒に頑張れたので、テストも同じようにと思っただけです。"
+        },
+        {
+          "type": "narration",
+          "text": "九条くんの解説はわかりやすくて、ふと気づくと二人きりの図書館で何時間も過ごしていた。"
+        },
+        {
+          "type": "narration",
+          "text": "ノートを覗き込む距離が、ハッカソンのときよりもずっと近い気がする——"
+        }
+      ]
+    },
+    {
+      "id": "oct_miyoshi_01",
+      "background": "izakaya",
+      "bgm": null,
+      "route": "miyoshi",
+      "characters": [
+        { "id": "miyoshi", "position": "center" }
+      ],
+      "dialogues": [
+        {
+          "type": "narration",
+          "text": "バイト終わり、三好先輩からメッセージが来た。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "miyoshi",
+          "text": "テスト勉強しんどいやろ？　閉店後の店で一緒に勉強せーへん？　店長にはOKもらってるで。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "haruka",
+          "text": "えっ、いいんですか？　ありがとうございます！"
+        },
+        {
+          "type": "narration",
+          "text": "閉店後の静かな店内。三好先輩は学科が違うのに、丁寧に教えてくれた。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "miyoshi",
+          "text": "お、ここ正解やん！　ちゃんとわかってるやないか。自信持ちや。"
+        },
+        {
+          "type": "narration",
+          "text": "普段のはしゃいだ雰囲気とは違う、真面目な先輩の横顔にドキッとした。"
+        }
+      ]
+    },
+    {
+      "id": "oct_matsuki_01",
+      "background": "library",
+      "bgm": null,
+      "route": "matsuki",
+      "characters": [
+        { "id": "matsuki", "position": "center" }
+      ],
+      "dialogues": [
+        {
+          "type": "dialogue",
+          "speaker": "matsuki",
+          "text": "春香ちゃん、テスト勉強大変？　よかったらうちで勉強しない？　お母さんがお菓子作ってくれるよ。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "haruka",
+          "text": "松木先輩のお家……！　お邪魔します！"
+        },
+        {
+          "type": "narration",
+          "text": "先輩の実家は、子どもの頃に遊びに来た記憶のある場所だった。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "matsuki",
+          "text": "覚えてる？　昔もこの部屋で一緒に宿題やったよね。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "haruka",
+          "text": "あっ……そうだ、この本棚に絵本がたくさん並んでて……懐かしい。"
+        },
+        {
+          "type": "narration",
+          "text": "幼い頃の思い出が蘇る。松木先輩の隣にいると、どこか安心する。ずっと昔から変わらない温かさだ。"
+        }
+      ]
+    },
+    {
+      "id": "oct_02",
+      "background": "campus_entrance",
+      "bgm": null,
+      "characters": [],
+      "dialogues": [
+        {
+          "type": "narration",
+          "text": "なんとか中間テストを乗り越えた。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "haruka",
+          "text": "終わったぁ……！　今回も生き延びた……。"
+        },
+        {
+          "type": "narration",
+          "text": "秋の風が心地よい。次は文化祭——楽しみだな。"
+        }
+      ]
+    }
+  ]
+}

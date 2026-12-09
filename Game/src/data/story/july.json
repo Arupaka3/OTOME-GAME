@@ -1,0 +1,100 @@
+{
+  "month": 7,
+  "monthName": "7月",
+  "title": "期末テスト",
+  "scenes": [
+    {
+      "id": "july_01",
+      "background": "library",
+      "bgm": null,
+      "characters": [],
+      "dialogues": [
+        {
+          "type": "narration",
+          "text": "七月。初めての大学の期末テストが迫っていた。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "haruka",
+          "text": "プログラミングの課題もあるし、テスト範囲も広いし……どうしよう。"
+        },
+        {
+          "type": "narration",
+          "text": "図書館に引きこもって勉強する毎日。ノートを広げてみるけれど、なかなか頭に入らない。"
+        }
+      ]
+    },
+    {
+      "id": "july_02",
+      "background": "izakaya",
+      "bgm": null,
+      "characters": [
+        { "id": "miyoshi", "position": "center" }
+      ],
+      "dialogues": [
+        {
+          "type": "narration",
+          "text": "テスト期間中だけど、今日からバイトの初日。花奈先輩に紹介してもらった居酒屋だ。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "miyoshi",
+          "text": "おっ！　新しいバイトの子？　俺、三好。ここは高校の頃から働いてんねん。よろしくな！"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "haruka",
+          "text": "あっ、スポーツフェスティバルのときの……！　三好先輩！"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "miyoshi",
+          "text": "おー覚えてくれてるやん！　嬉しいわぁ。ここではバイト仲間やし、気楽にいこな。"
+        },
+        {
+          "type": "narration",
+          "text": "三好先輩はテキパキと仕事をしながらも、私が困っているとすぐに駆けつけてくれた。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "miyoshi",
+          "text": "あ、グラスはこう持つと安定するで。最初は誰でも緊張するもんや。"
+        }
+      ]
+    },
+    {
+      "id": "july_03",
+      "background": "cafeteria",
+      "bgm": null,
+      "characters": [
+        { "id": "kujo", "position": "left" },
+        { "id": "kana", "position": "right" }
+      ],
+      "dialogues": [
+        {
+          "type": "narration",
+          "text": "なんとか期末テストを乗り越えた！"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "kana",
+          "text": "お疲れさま〜！　春香ちゃん、テストどうだった？"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "haruka",
+          "text": "なんとか……九条くんにノート見せてもらったおかげで助かったよ。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "kujo",
+          "text": "僕は何もしていません。佐藤さんが頑張った結果です。"
+        },
+        {
+          "type": "narration",
+          "text": "相変わらず素っ気ない九条くんだけど、ほんの少しだけ口元が緩んでいるように見えた。"
+        }
+      ]
+    }
+  ]
+}

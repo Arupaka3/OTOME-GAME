@@ -1,0 +1,107 @@
+{
+  "month": 4,
+  "monthName": "4月",
+  "title": "出会い",
+  "scenes": [
+    {
+      "id": "april_01",
+      "background": "campus_entrance",
+      "bgm": null,
+      "characters": [],
+      "dialogues": [
+        {
+          "type": "narration",
+          "text": "桜が舞い散る四月の朝。私は胸を高鳴らせながら、千葉理工大学の正門をくぐった。"
+        },
+        {
+          "type": "narration",
+          "text": "情報工学部情報工学科——それが今日から私の居場所になる。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "haruka",
+          "text": "わぁ……キャンパス広い……！　迷子にならないようにしないと。"
+        },
+        {
+          "type": "narration",
+          "text": "地図を片手にキョロキョロしながら、私は最初の講義室を目指して歩き出した。"
+        }
+      ]
+    },
+    {
+      "id": "april_02",
+      "background": "classroom",
+      "bgm": null,
+      "characters": [
+        { "id": "kujo", "position": "center" }
+      ],
+      "dialogues": [
+        {
+          "type": "narration",
+          "text": "なんとか教室にたどり着くと、窓際の席に一人の男子学生が静かに座っていた。"
+        },
+        {
+          "type": "narration",
+          "text": "整った顔立ちに無表情——どこか近寄りがたい雰囲気がある。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "kujo",
+          "text": "……隣、空いていますよ。よろしければどうぞ。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "haruka",
+          "text": "あ、ありがとうございます！　私、佐藤春香です。よろしくお願いします！"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "kujo",
+          "text": "九条です。……よろしくお願いします。"
+        },
+        {
+          "type": "narration",
+          "text": "短い言葉だったけれど、声は思ったよりずっと穏やかだった。"
+        }
+      ]
+    },
+    {
+      "id": "april_03",
+      "background": "cafeteria",
+      "bgm": null,
+      "characters": [
+        { "id": "kana", "position": "center" }
+      ],
+      "dialogues": [
+        {
+          "type": "narration",
+          "text": "お昼休み。広い学食でどこに座ろうか迷っていると、明るい声が聞こえた。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "kana",
+          "text": "ねぇ、一年生？　ここ空いてるよ、一緒に食べよ！"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "haruka",
+          "text": "えっ、いいんですか？　ありがとうございます！"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "kana",
+          "text": "私は佐藤花奈、二年生。同じ情報工学科だよ。なんでも聞いてね！"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "haruka",
+          "text": "佐藤……あっ、同じ名字ですね！　なんだか親近感！"
+        },
+        {
+          "type": "narration",
+          "text": "花奈先輩の気さくな笑顔に、緊張していた心がほっとほどけた。大学生活、なんとかやっていけそうだ。"
+        }
+      ]
+    }
+  ]
+}
